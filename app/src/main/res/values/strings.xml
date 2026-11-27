@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">S&amp;B Builders</string>
+    <string name="tab_portal">Team Portal</string>
+    <string name="tab_showcase">Showcase</string>
+    <string name="tab_pwa_kit">PWA Kit</string>
+    <string name="portal_url">https://sb-builders-team-man-vjdj.bolt.host</string>
+    <string name="status_online">Live</string>
+    <string name="status_loading">Syncing…</string>
+    <string name="status_offline">Offline</string>
+    <string name="action_refresh">Refresh portal</string>
+    <string name="action_back">Previous page</string>
+    <string name="action_open_browser">Open in browser</string>
+    <string name="offline_title">Unable to reach S&amp;B Builders</string>
+    <string name="offline_subtitle">Check your connection or preview the bundled offline shell and PWABuilder kit.</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="action_preview_offline">Open Offline Shell</string>
+    <string name="action_open_pwa_kit">View PWA Kit</string>
+</resources>

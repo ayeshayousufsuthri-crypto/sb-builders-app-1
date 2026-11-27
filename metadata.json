@@ -1,0 +1,6 @@
+{
+  "name": "S&B Builders",
+  "description": "S&B Builders team management and PWA-enabled Android app connected to sb-builders-team-man-vjdj.bolt.host.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
